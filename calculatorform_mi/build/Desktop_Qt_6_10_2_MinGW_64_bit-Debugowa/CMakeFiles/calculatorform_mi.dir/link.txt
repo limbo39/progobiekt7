@@ -1,0 +1,3 @@
+C:\Programy\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\calculatorform_mi.dir/objects.a
+C:\Programy\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\calculatorform_mi.dir/objects.a @CMakeFiles\calculatorform_mi.dir\objects1.rsp
+C:\Programy\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\calculatorform_mi.dir/objects.a -Wl,--no-whole-archive -o calculatorform_mi.exe -Wl,--out-implib,libcalculatorform_mi.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\calculatorform_mi.dir\linkLibs.rsp

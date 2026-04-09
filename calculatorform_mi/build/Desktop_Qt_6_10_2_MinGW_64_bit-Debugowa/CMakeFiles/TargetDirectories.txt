@@ -1,0 +1,9 @@
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/calculatorform_mi.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/edit_cache.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/rebuild_cache.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/list_install_components.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/install.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/install/local.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/install/strip.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/calculatorform_mi_autogen_timestamp_deps.dir
+C:/Programy/Qt/Examples/Qt-6.10.2/designer/calculatorform_mi/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debugowa/CMakeFiles/calculatorform_mi_autogen.dir
